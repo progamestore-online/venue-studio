@@ -27,7 +27,7 @@ describe('install metadata', () => {
     expect(html).toContain('<link rel="apple-touch-icon" href="/apple-touch-icon.png" />');
     expect(html).toContain('<meta name="apple-mobile-web-app-capable" content="yes" />');
     expect(html).toContain('<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />');
-    expect(html).toContain('<meta name="apple-mobile-web-app-title" content="APPNAME" />');
+    expect(html).toContain('<meta name="apple-mobile-web-app-title" content="Venue Studio" />');
     expect(html).toContain('viewport-fit=cover');
     expectPng('/apple-touch-icon.png', 180);
   });
