@@ -19,7 +19,7 @@ export default function App() {
 
   // Persistent world: auto-connect to "world" room on mount
   const room = useRooms<ServerMsg, ClientMsg>({
-    gameId: 'APPNAME',
+    gameId: "venue-studio",
     roomId: 'world',
     onMessage(msg) {
       if (msg.type === 'welcome') {
@@ -50,7 +50,7 @@ export default function App() {
   }, []);
 
   return (
-    <GameShell gameName="APPNAME" topbar={<GameTopbar title="APPNAME" stats={[{ label: 'Players', value: peers.length }]} />}>
+    <GameShell gameName="Venue Studio" topbar={<GameTopbar title="Venue Studio" stats={[{ label: 'Players', value: peers.length }]} />}>
       <GameAuth />
       <div style={{ position: 'relative', width: '100%', height: '100%' }}>
         <canvas

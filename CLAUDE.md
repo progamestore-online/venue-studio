@@ -1,8 +1,8 @@
-# APPNAME
+# Venue Studio
 
 A 3D persistent-world multiplayer game on ProGameStore.
 
-- Subdomain: `APPNAME.progamestore.online`
+- Subdomain: `venue-studio.progamestore.online`
 - Dev: `pnpm install && pnpm dev`
 - Build: `pnpm build`
 - Deploy: `wrangler deploy` (Workers, not Pages -- needed for Durable Objects)

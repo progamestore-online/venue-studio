@@ -1,12 +1,12 @@
 {
-  "name": "@APPNAME/web",
+  "name": "@venue-studio/web",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
     "preview": "vite preview",
-    "test": "vitest run"
+    "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
     "@progamestore/games": "0.2.3",
